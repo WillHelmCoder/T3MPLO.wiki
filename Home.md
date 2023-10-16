@@ -1,2 +1,3 @@
-Welcome to the t3mplo wiki!
-https://www.youtube.com/watch?v=pbLqlMC4ruo
+` \n{\n  \"dayOfTheWeek\": \"Monday\",\n  \"greeting\": \"Hello\"\n}\n `
+
+`dfgdfg`df
